@@ -106,7 +106,7 @@ button { font: inherit; }
   align-items: center; 
   overflow: hidden; 
   color: white; 
-  background: #1e3a8a url("images/hero.jpg") center 25% / cover no-repeat; 
+  background: #1e3a8a url("hero.jpg") center 25% / cover no-repeat; 
 }
 
 /* The Bluish Cloud Overlay (No harsh cuts, smooth radial gradient) */
@@ -179,7 +179,7 @@ h1 em, h2 em { color: var(--yellow); font-weight: 500; font-style: italic; }
 /* Leadership */
 .leadership { background: var(--white); }
 .leadership-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 100px; align-items: center; }
-.leader-photo { min-height: 490px; background: linear-gradient(0deg, rgba(30,64,175,.25), rgba(30,64,175,.05)), #dbeafe url("images/pastor.jpg") center top/cover no-repeat; display: flex; align-items: end; padding: 18px; border-radius: 12px; box-shadow: 0 24px 48px rgba(30,64,175,.15); transition: transform .4s ease; }
+.leader-photo { min-height: 490px; background: linear-gradient(0deg, rgba(30,64,175,.25), rgba(30,64,175,.05)), #dbeafe url("pastor.jpg") center top/cover no-repeat; display: flex; align-items: end; padding: 18px; border-radius: 12px; box-shadow: 0 24px 48px rgba(30,64,175,.15); transition: transform .4s ease; }
 .leader-photo:hover { transform: scale(1.02); }
 .leader-copy .lead { margin-bottom: 10px; }
 .leader-name { margin: 28px 0 2px; font: 600 22px var(--serif); color: var(--blue); }
