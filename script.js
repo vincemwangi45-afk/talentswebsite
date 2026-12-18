@@ -135,14 +135,14 @@ document.addEventListener("DOMContentLoaded", () => {
       location: "Main Sanctuary",
       image: "eve.jpg"
     },
-    {
+        {
       id: "u5",
       department: "general",
-      title: "End of Year Crossover",
-      description: "Cross over into the new year with prayer, worship and thanksgiving.",
+      title: "Crossover Kesha Night Service",
+      description: "Come experience unstoppable breakthroughs. Crossover into the new year with prayer, worship and thanksgiving.",
       date: "2026-12-31",
-      time: "8:00 PM – 12:00 AM",
-      location: "Main Sanctuary",
+      time: "8:00 PM till Dawn",
+      location: "Talents Revival Churches Int'l, Thika Landless, Kenya",
       image: "crossover.jpg"
     },
 
