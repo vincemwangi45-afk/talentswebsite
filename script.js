@@ -113,7 +113,7 @@ document.addEventListener("DOMContentLoaded", () => {
       date: "2026-12-13",
       time: "9:00 AM – 2:00 PM",
       location: "Main Sanctuary",
-      image: "images/thanksgiving.jpg" // YOUR LOCAL IMAGE
+      image: "thanksgiving.jpg"
     },
     {
       id: "u3",
@@ -133,7 +133,7 @@ document.addEventListener("DOMContentLoaded", () => {
       date: "2026-12-25",
       time: "5:00 PM – 8:00 PM",
       location: "Main Sanctuary",
-      image: "images/eve.jpg" // YOUR LOCAL IMAGE
+      image: "eve.jpg"
     },
     {
       id: "u5",
@@ -175,7 +175,7 @@ document.addEventListener("DOMContentLoaded", () => {
       date: "2025-11-29",
       time: "10:00 AM – 2:00 PM",
       location: "T.R.C INT'L THIKA LANDLESS",
-      image: "images/youths.jpg" // YOUR LOCAL IMAGE
+      image: "youths.jpg"
     },
     {
       id: "p4",
