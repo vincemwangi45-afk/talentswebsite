@@ -143,7 +143,7 @@ document.addEventListener("DOMContentLoaded", () => {
       date: "2026-12-31",
       time: "8:00 PM – 12:00 AM",
       location: "Main Sanctuary",
-      image: "https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=1000&q=80"
+      image: "crossover.jpg"
     },
 
     // ---- RECENT EVENTS ----
