@@ -1,5 +1,45 @@
-/* script.js — Navigation, back-to-top, YouTube Live fetch, and automated events engine */
+/* script.js — Navigation, back-to-top, YouTube Live fetch, automated events engine, PWA layer */
 document.addEventListener("DOMContentLoaded", () => {
+
+  /* ---------- PWA: register service worker ---------- */
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("sw.js").catch(() => {});
+  }
+
+  /* ---------- PWA: install prompt capture + Get App button ---------- */
+  let deferredPrompt = null;
+  window.addEventListener("beforeinstallprompt", (e) => {
+    e.preventDefault();
+    deferredPrompt = e;
+  });
+
+  const getAppBtn = document.getElementById("get-app-btn");
+  if (getAppBtn) {
+    getAppBtn.addEventListener("click", async (e) => {
+      e.preventDefault();
+      if (deferredPrompt) {
+        deferredPrompt.prompt();
+        try {
+          const result = await deferredPrompt.userChoice;
+          if (result && result.outcome === "accepted") deferredPrompt = null;
+        } catch (_) {}
+      } else {
+        // Fallback: not installable right now (e.g. already installed, or not Chrome)
+        alert(
+          "To install the app: open this site in Chrome, tap the browser menu, then choose \"Add to Home screen\" or \"Install app\"."
+        );
+      }
+    });
+  }
+
+  /* ---------- PWA: detect standalone mode (for optional app-only UI) ---------- */
+  const isStandalone =
+    window.matchMedia("(display-mode: standalone)").matches ||
+    window.navigator.standalone === true;
+  if (isStandalone) {
+    document.documentElement.classList.add("is-app");
+  }
+
   /* ---------- Mobile nav ---------- */
   const menuButton = document.querySelector(".menu-toggle");
   const navigation = document.querySelector(".primary-nav");
