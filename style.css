@@ -432,3 +432,61 @@ h1 em, h2 em { color: var(--yellow); font-weight: 500; font-style: italic; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
 }
+/* ===== Floating Get App Button (added, sits above WhatsApp) ===== */
+.floating-get-app {
+  position: fixed;
+  left: 22px;
+  bottom: 88px; /* clears the 56px WhatsApp button + 22px gap */
+  width: 56px;
+  height: 56px;
+  display: grid;
+  place-items: center;
+  background: var(--blue);
+  color: white;
+  border-radius: 50%;
+  box-shadow: 0 8px 24px rgba(30, 64, 175, 0.45);
+  z-index: 15;
+  transition: transform .25s ease, box-shadow .25s ease, background .25s ease;
+  animation: get-app-bounce 2s infinite;
+}
+.floating-get-app svg {
+  width: 28px;
+  height: 28px;
+}
+.floating-get-app span {
+  position: absolute;
+  bottom: -20px;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: .08em;
+  color: var(--blue);
+  white-space: nowrap;
+  text-shadow: 0 1px 2px rgba(255,255,255,.8);
+}
+.floating-get-app:hover {
+  background: var(--blue-light);
+  transform: scale(1.12) translateY(-4px);
+  box-shadow: 0 14px 32px rgba(30, 64, 175, 0.6);
+  animation-play-state: paused;
+}
+@keyframes get-app-bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+@media (max-width: 700px) {
+  .floating-get-app {
+    width: 50px;
+    height: 50px;
+    left: 16px;
+    bottom: 76px;
+  }
+  .floating-get-app svg {
+    width: 26px;
+    height: 26px;
+  }
+  .floating-get-app span {
+    font-size: 8px;
+    bottom: -18px;
+  }
+}
