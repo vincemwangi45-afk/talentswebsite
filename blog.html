@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Devotionals, church news and encouragement from Talents Revival Churches International, Thika Landless.">
+  <meta name="theme-color" content="#1e3a8a">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Blog | Talents Revival Churches Int’l</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700;9..40,800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+  <script src="blog.js" defer></script>
+</head>
+<body>
+  <!-- Moving Ticker -->
+  <div class="ticker-wrap">
+    <div class="ticker">
+      <span class="ticker__item">Welcome to Talents Revival Churches International, Thika Landless · Sunday Worship Service: 9:30 AM - 12:30 PM · Call Us: 0701860252 · Join us for weekly fellowships: Goshen (Mon), Agape (Tue), Ebenezer (Thur), Bethsida (Thur), Emmanuel (Fri) · We have departments for Youths, Sunday School, Teens, Men, and Ladies · All are welcome! &nbsp;&nbsp;&nbsp;&nbsp;</span>
+      <span class="ticker__item" aria-hidden="true">Welcome to Talents Revival Churches International, Thika Landless · Sunday Worship Service: 9:30 AM - 12:30 PM · Call Us: 0701860252 · Join us for weekly fellowships: Goshen (Mon), Agape (Tue), Ebenezer (Thur), Bethsida (Thur), Emmanuel (Fri) · We have departments for Youths, Sunday School, Teens, Men, and Ladies · All are welcome! &nbsp;&nbsp;&nbsp;&nbsp;</span>
+    </div>
+  </div>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="index.html#top" aria-label="Talents Revival Churches home">
+        <img src="logo.jpg" alt="Talents Revival Churches Logo" class="brand-logo" onerror="this.onerror=null; this.outerHTML='<div class=\'brand-mark\'>TR</div>';">
+        <span class="brand-copy">
+          <strong>TALENTS REVIVAL</strong>
+          <small>CHURCHES INTERNATIONAL</small>
+        </span>
+      </a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="index.html#about">About</a>
+        <a href="index.html#leadership">Leadership</a>
+        <a href="index.html#departments">Departments</a>
+        <a href="index.html#events">Events</a>
+        <a href="index.html#programs">Programs</a>
+        <a href="blog.html" class="active" aria-current="page">Blog</a>
+        <a href="index.html#contact" class="nav-cta">Visit Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Blog Hero -->
+    <section class="blog-hero">
+      <div class="container">
+        <p class="eyebrow light">DEVOTIONALS · NEWS · ENCOURAGEMENT</p>
+        <h1>From our <em>church family.</em></h1>
+        <p class="hero-intro">Read devotionals, church news and words of encouragement from Talents Revival Churches International.</p>
+      </div>
+    </section>
+
+    <!-- Blog Listing -->
+    <section class="blog-section section-pad" id="blog-list">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow">LATEST POSTS</p><h2>Our <em>Blog.</em></h2></div>
+          <p>Faith-filled articles to encourage your walk with God throughout the week.</p>
+        </div>
+
+        <div class="blog-controls">
+          <div class="department-filters" role="group" aria-label="Filter blog posts by category">
+            <button class="filter-btn active" data-category="all">All Posts</button>
+            <button class="filter-btn" data-category="devotional">Devotionals</button>
+            <button class="filter-btn" data-category="news">Church News</button>
+            <button class="filter-btn" data-category="testimony">Testimonies</button>
+            <button class="filter-btn" data-category="youth">Youth</button>
+          </div>
+        </div>
+
+        <div id="blog-grid" class="blog-grid"></div>
+        <p id="no-blog" class="event-empty" hidden>No posts found in this category yet.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Single Post Modal -->
+  <div class="post-modal" id="post-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="post-modal-title">
+    <div class="post-modal-backdrop" data-close-modal></div>
+    <article class="post-modal-content">
+      <button class="post-modal-close" aria-label="Close post" data-close-modal>&times;</button>
+      <img id="post-modal-image" class="post-modal-image" src="" alt="">
+      <div class="post-modal-body">
+        <span id="post-modal-category" class="post-category"></span>
+        <h2 id="post-modal-title"></h2>
+        <p id="post-modal-meta" class="post-meta"></p>
+        <div id="post-modal-content" class="post-content"></div>
+      </div>
+    </article>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand footer-brand" href="index.html#top">
+        <img src="logo.jpg" alt="Talents Revival Churches Logo" class="brand-logo footer-logo" onerror="this.onerror=null; this.outerHTML='<div class=\'brand-mark\'>TR</div>';">
+        <span class="brand-copy"><strong>TALENTS REVIVAL</strong><small>CHURCHES INTERNATIONAL</small></span>
+      </a>
+      <p>Thika Landless, Thika, Kenya</p>
+      <span>© <span id="year"></span> Talents Revival Churches International. All rights reserved.</span>
+    </div>
+  </footer>
+  <a class="back-to-top" href="#top" aria-label="Back to top">↑</a>
+</body>
+</html>
