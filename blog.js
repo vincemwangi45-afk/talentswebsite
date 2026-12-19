@@ -32,13 +32,13 @@ document.addEventListener("DOMContentLoaded", () => {
     {
       id: "b3",
       category: "testimony",
-      title: "A Testimony of God's Healing",
+      title: "A Testimony of Car Accident Survival",
       excerpt: "One of our members shares how God carried them through a difficult time.",
       date: "2025-12-22",
       author: "A Church Member",
-      image: "https://images.unsplash.com/photo-1473177104440-ffee2f376098?auto=format&fit=crop&w=1000&q=80",
+      image: "car.jpg",
       content: `
-        <p>I want to testify to the goodness of God. Last year was a difficult season for my family, but through prayer and the support of this church family, we experienced God's healing and provision.</p>
+        <p>I want to testify to the goodness of God. Last year was a difficult season for me, but through prayer and the support of this church family, i experienced God's healing and provision.</p>
         <p>I encourage anyone going through a tough time to hold on to faith and to reach out to the church for prayer support.</p>
         <p>God is still in the business of doing miracles today.</p>
       `
