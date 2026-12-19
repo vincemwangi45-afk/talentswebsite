@@ -8,7 +8,7 @@ document.addEventListener("DOMContentLoaded", () => {
       excerpt: "Life has its ups and downs, but God remains faithful through them all.",
       date: "2026-01-12",
       author: "Rev. Francis Gatundu",
-      image: "https://images.unsplash.com/photo-1507692049790-de58290a4334?auto=format&fit=crop&w=1000&q=80",
+      image: "pastor.jpg",
       content: `
         <p>Every season of life carries its own lessons. In the mountaintops we learn gratitude; in the valleys we learn dependence. Through it all, God's faithfulness never changes.</p>
         <p>Scripture reminds us in <strong>Isaiah 41:10</strong>: “Fear not, for I am with you; be not dismayed, for I am your God.” Whatever you are walking through today, you are not walking alone.</p>
@@ -22,7 +22,7 @@ document.addEventListener("DOMContentLoaded", () => {
       excerpt: "We are excited to announce the launch of our revamped Youth Department.",
       date: "2026-01-05",
       author: "Church Office",
-      image: "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1000&q=80",
+      image: "youth.jpg",
       content: `
         <p>We are delighted to announce the launch of our revamped Youth Department, designed to help young people grow in faith, discover purpose and build lasting friendships.</p>
         <p>Join us every Sunday after the main service for fellowship, games and biblical teaching tailored to the youth.</p>
